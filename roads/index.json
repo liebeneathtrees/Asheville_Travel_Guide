@@ -1,0 +1,101 @@
+{
+ "v": 1,
+ "updated": "2026-12-10",
+ "area": [
+  -84.752,
+  34.242,
+  -80.887,
+  36.576
+ ],
+ "source": "USDA Forest Service (CC BY 4.0)",
+ "forests": [
+  {
+   "forest": "Chattahoochee-Oconee National Forests",
+   "slug": "chattahoochee-oconee",
+   "files": {
+    "open": {
+     "file": "chattahoochee-oconee-open.json",
+     "roads": 372,
+     "bytes": 115947
+    },
+    "closed": {
+     "file": "chattahoochee-oconee-closed.json",
+     "roads": 244,
+     "bytes": 48074
+    }
+   },
+   "bbox": [
+    -84.73808,
+    34.46393,
+    -83.11619,
+    35.01777
+   ]
+  },
+  {
+   "forest": "Cherokee National Forest",
+   "slug": "cherokee",
+   "files": {
+    "open": {
+     "file": "cherokee-open.json",
+     "roads": 497,
+     "bytes": 131430
+    },
+    "closed": {
+     "file": "cherokee-closed.json",
+     "roads": 904,
+     "bytes": 155232
+    }
+   },
+   "bbox": [
+    -84.69087,
+    34.9881,
+    -81.69549,
+    36.60261
+   ]
+  },
+  {
+   "forest": "Francis Marion and Sumter National Forests",
+   "slug": "francis-marion-and-sumter",
+   "files": {
+    "open": {
+     "file": "francis-marion-and-sumter-open.json",
+     "roads": 317,
+     "bytes": 57791
+    },
+    "closed": {
+     "file": "francis-marion-and-sumter-closed.json",
+     "roads": 523,
+     "bytes": 56502
+    }
+   },
+   "bbox": [
+    -83.3354,
+    34.31627,
+    -81.30006,
+    34.9876
+   ]
+  },
+  {
+   "forest": "National Forests in North Carolina",
+   "slug": "north-carolina",
+   "files": {
+    "open": {
+     "file": "north-carolina-open.json",
+     "roads": 480,
+     "bytes": 143601
+    },
+    "closed": {
+     "file": "north-carolina-closed.json",
+     "roads": 1070,
+     "bytes": 269325
+    }
+   },
+   "bbox": [
+    -84.29339,
+    34.99256,
+    -81.5947,
+    36.21169
+   ]
+  }
+ ]
+}
